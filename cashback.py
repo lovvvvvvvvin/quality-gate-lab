@@ -5,4 +5,4 @@ def calculate_cashback(purchases: list[float], is_vip: bool = False) -> float:
             continue
         rate = 0.05 if is_vip else 0.02
         total += amount * rate
-    return round(total, 2)
+    return round(total, 0)
