@@ -1,4 +1,4 @@
-from cashback import calculate_cashback
+from cashback import calculate_cashback, calculate_discount
 
 
 def test_regular_cashback():
@@ -11,3 +11,7 @@ def test_vip_cashback_with_cents():
 
 def test_cashback_ignores_non_positive_purchases():
     assert calculate_cashback([100.0, 0.0, -50.0]) == 2.0
+
+
+def test_calculate_discount():
+    assert calculate_discount(200.0, 15) == 170.0
