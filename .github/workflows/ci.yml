@@ -31,4 +31,4 @@ jobs:
         run: ruff check .
 
       - name: Запуск тестов (Pytest)
-        run: pytest
+        run: python -m pytest
